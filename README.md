@@ -28,8 +28,8 @@
 
 1. **Клонируйте проект:**
 ```bash
-git clone https://github.com/твой-логин/unity-hookah-bot.git
-cd unity-hookah-bot
+git clone https://github.com/твой-логин/project_chat_bot_for_shop.git
+cd project_chat_bot_for_shop
 
 ```
 
@@ -57,7 +57,7 @@ python unity_bot.py
 ├── unity_bot.py       # Сердце бота (логика и хендлеры)
 ├── amvera.yml         # Конфиг для деплоя в облако
 ├── requirements.txt   # Список необходимых библиотек
-├── .env.example       # Шаблон для ваших секретных ключей
+├── .env.              # Шаблон для ваших секретных ключей
 └── .gitignore         # Список файлов, которые не попадут в открытый доступ
 
 ```
